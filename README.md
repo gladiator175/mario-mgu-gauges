@@ -1,5 +1,13 @@
 # Mario Cluster — BMW 540i xDrive
 
+Version **0.4.6** updates the slim fuel and temperature bars across all eleven themes with a satin silver bevel and chamfered ends. Both fixed midpoint pointers sit outside their bars and point inward toward the bar, matching the approved A design. Bar positions, width, live fill mapping and all temperature behavior remain unchanged; this release does not implement an OEM combined-temperature or center-hold map.
+
+MPH and digital RPM now accept changed readings every **50 ms (20 Hz)** instead of 200 ms (5 Hz). The existing 20 Hz gauge loop stays unchanged. RPM filtering is reduced from 120 ms to **40 ms**, retaining the 50 RPM display steps and 40 RPM deadband. Notifications, speed source and calibration are unchanged: this removes app-side redraw delay but cannot make the source report faster or guarantee agreement with BMW's indicated speed/HUD.
+
+Validation: production GLSL compiled and rendered through offscreen EGL/GLES at zero/half/full scale; midpoint pointers remain outside on both sides; actual text rendering exercised at 50 ms across all themes; rising/falling RPM filter checks and existing layout/temperature/label checks pass. Source packaged using a host-only SDK placeholder, excluded from the bundle. No on-car latency or compositor validation has been performed.
+
+![0.4.6 production shader preview](bars-046-preview.png)
+
 Version **0.4.5** adds **Mario Sky**, a separate sky-and-floating-bricks theme without Bowser. Both existing Bowser backgrounds stay unchanged. Every one of the eleven themes now uses antialiased Super Mario 64-style RPM/mph labels and the approved pixel mushroom A immediately left of the small RPM lettering, about 25% taller than the label. Gothic speed/RPM numbers, live rainbow fills, coolant/oil bars and midpoint ticks are retained.
 
 ![Mario Sky with universal SM64 labels and mushroom A](mario-sky-only-045.png)
@@ -51,7 +59,7 @@ The full-width scene covers only y=0..659 of the 1920×720 cluster. No new overl
 ## Installation
 
 1. Turn any other Cluster Themes app Off first. Keep `cluster-render >= 0.5.1` installed.
-2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.5**.
+2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.6**.
 3. Open the app and enable **Mario cluster On / Off** while parked.
 4. Enable **Change with SPORT / COMFORT / ECO PRO** if needed, then assign the three mode backgrounds in All settings.
 5. Verify speed/RPM readability, factory warnings, and that Off restores the stock display.
