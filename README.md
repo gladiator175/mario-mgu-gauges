@@ -1,5 +1,11 @@
 # Mario Cluster — BMW 540i xDrive
 
+Version **0.4.3** adds the supplied Mario sky and copied floating bricks behind Bowser, with his original dark circular surround fading into the sky. Terrain, hills, bushes and pipes are excluded. Solid rainbow gauge fill now rises and falls with live MPH/RPM; the outlines remain visible. The blue bottom strip shows coolant temperature, the red strip shows oil temperature, and the side temperature gauge reads coolant with a fixed midpoint tick matching fuel.
+
+![Bowser sky, temperature bars and half-full live gauge example](sky-gauges-preview.png)
+
+Offscreen GPU checks compile the actual production shader and verify zero/half/full fills and persistent midpoint ticks. This is local validation; real vehicle visibility still needs a parked check.
+
 Version **0.4.2** renames the updated selection to **Bowser Face — MPH side** in both the main theme picker and drive-mode choices, and updates cluster numerals to an Espada-inspired gothic style using the SIL OFL licensed UnifrakturCook font. The main digits are smaller: four RPM digits occupy 248 of the 360 available pixels, with 56 pixels of side clearance. Gauge scales and numeric temperature/boost values use matching numerals. This is an inspired style, not an official Bleach font. Background artwork and gauge positions are unchanged.
 
 ![Gothic numerals, including a full 7000 RPM readout](number-font-preview.png)
@@ -33,7 +39,7 @@ The full-width scene covers only y=0..659 of the 1920×720 cluster. No new overl
 ## Installation
 
 1. Turn any other Cluster Themes app Off first. Keep `cluster-render >= 0.5.1` installed.
-2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.1**.
+2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.3**.
 3. Open the app and enable **Mario cluster On / Off** while parked.
 4. Enable **Change with SPORT / COMFORT / ECO PRO** if needed, then assign the three mode backgrounds in All settings.
 5. Verify speed/RPM readability, factory warnings, and that Off restores the stock display.
@@ -52,7 +58,7 @@ Unzip source.zip to inspect the source. `tools/generate-scenes.py` reproduces th
 
 All nine minimum packed plans use four layers and 10.27 MiB of double-buffered image memory, including the scene texture, under the renderer's eight-layer per-connection and 16 MiB shared image budgets. Other apps share this image budget.
 
-Local source packaging was verified with the upstream bench SDK stub, excluded from the source bundle and all published files. This is not an on-car validation. The shader-budget checker reports no known crash threshold exceeded. The actual gauge shader compiled and rendered locally through EGL/OpenGL ES (Mesa), and the preview combines that shader with the actual text glyphs and background asset. This does not verify the vehicle's compositor or warning-display behavior. `python tests/check-bowser-source.py` checks source hashes, exact sampled RGB in the unfeathered interior, black RPM-side pixels and absent square corners.
+Local source packaging was verified with the upstream bench SDK stub, excluded from the source bundle and all published files. This is not an on-car validation. The shader-budget checker reports no known crash threshold exceeded. The actual gauge shader compiled and rendered locally through EGL/OpenGL ES (Mesa), and the preview combines that shader with the actual text glyphs and background asset. This does not verify the vehicle's compositor or warning-display behavior. `python tests/check-bowser-source.py` checks source hashes, exact sampled RGB in the unfeathered interior, exact source sky outside the face and the circular fade into sky.
 
 The 0.3.1 fix remains: no unused HmiMediaState manifest entry or runtime subscription requests media instance 1. Owner-VIN pairing, panel output target, native shutdown guards and read-only vehicle signals remain in place.
 
