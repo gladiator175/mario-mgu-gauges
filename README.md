@@ -1,6 +1,6 @@
 # Mario Cluster — BMW 540i xDrive
 
-Version **0.4.2** updates cluster numerals to an Espada-inspired gothic style using the SIL OFL licensed UnifrakturCook font. The main digits are smaller: four RPM digits occupy 248 of the 360 available pixels, with 56 pixels of side clearance. Gauge scales and numeric temperature/boost values use matching numerals. This is an inspired style, not an official Bleach font. Background artwork and gauge positions are unchanged.
+Version **0.4.2** renames the updated selection to **Bowser Face — MPH side** in both the main theme picker and drive-mode choices, and updates cluster numerals to an Espada-inspired gothic style using the SIL OFL licensed UnifrakturCook font. The main digits are smaller: four RPM digits occupy 248 of the 360 available pixels, with 56 pixels of side clearance. Gauge scales and numeric temperature/boost values use matching numerals. This is an inspired style, not an official Bleach font. Background artwork and gauge positions are unchanged.
 
 ![Gothic numerals, including a full 7000 RPM readout](number-font-preview.png)
 
