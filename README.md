@@ -1,8 +1,12 @@
 # Mario Cluster — BMW 540i xDrive
 
-Instrument-cluster theme app derived from bimmer-lab/apps, using cluster-render. Version 0.3.0 changes the output target from the earlier center-screen app to the actual instrument cluster. This is owner-VIN paired and starts Off.
+Instrument-cluster theme app derived from bimmer-lab/apps, using cluster-render. Version 0.3.1 changes the output target from the earlier center-screen app to the actual instrument cluster. This is owner-VIN paired and starts Off.
 
 ![Character selection preview](character-selections.png)
+
+## 0.3.1 installation fix
+
+Removes the unused HmiMediaState now-playing manifest entry and runtime subscription. The inherited entry requested instance `1`, but the owner unit reports `HMI_CID`, `HMI_FoMo_Left` and `HMI_FoMo_Right`. Mario layouts do not use media metadata. This fixes that specific manifest blocker without adding a guessed replacement instance. Vehicle validation is still required.
 
 ## Selections
 
@@ -26,7 +30,7 @@ Every selection uses angular Sport-style speed and RPM brackets with Rainbow Roa
 
 1. In the already-installed Cluster Themes app, select Off before using Mario Cluster. Do not run two cluster themes together.
 2. Keep cluster-render installed from robertnisipeanu/idrive-apps; this project declares cluster-render >= 0.5.1. MGU Store's source builds also need its Python and deploy components.
-3. Refresh the gladiator175/mario-mgu-gauges source, following the main branch. Install/update **Mario Cluster 0.3.0**. This replaces the earlier Mario M Sport app under the same application id.
+3. Refresh the gladiator175/mario-mgu-gauges source, following the main branch. Install/update **Mario Cluster 0.3.1**. This replaces the earlier Mario M Sport app under the same application id.
 4. Open Mario Cluster from iDrive's apps menu. Press **Mario cluster On / Off**, or use All settings → Mario cluster On / Off. Off releases the theme layers; the factory display returns.
 5. Pick a character selection. To assign them by drive mode, enable **Change with SPORT / COMFORT / ECO PRO** and choose In Comfort, In Sport and In Eco Pro. Defaults are Mario, Bowser and Luigi respectively. The master switch remains Off until the owner turns it on.
 6. Demo data defaults Off. The theme keeps running after leaving its center-screen control page while enabled, like the original Cluster Themes app.
