@@ -2,7 +2,7 @@
   "id": "mario_msport",
   "title": "Mario Cluster",
   "description": "Continuous original pixel-art Mario worlds, drive-mode backgrounds and Rainbow Road cluster gauges.",
-  "version": "0.4.4",
+  "version": "0.4.5",
   "vendor": "custom",
   "loggingId": "OAMR",
   "iconGlyph": "CLU",
@@ -157,6 +157,10 @@
           "Bowser Face \u2014 Dark"
         ],
         [
+          "mario_sky",
+          "Mario Sky"
+        ],
+        [
           "ghost",
           "Boo, Goomba & Piranha"
         ],
@@ -215,6 +219,10 @@
           "Bowser Face \u2014 Dark"
         ],
         [
+          "mario_sky",
+          "Mario Sky"
+        ],
+        [
           "ghost",
           "Boo, Goomba & Piranha"
         ],
@@ -267,6 +275,10 @@
           "Bowser Face \u2014 Dark"
         ],
         [
+          "mario_sky",
+          "Mario Sky"
+        ],
+        [
           "ghost",
           "Boo, Goomba & Piranha"
         ],
@@ -317,6 +329,10 @@
         [
           "bowser_dark",
           "Bowser Face \u2014 Dark"
+        ],
+        [
+          "mario_sky",
+          "Mario Sky"
         ],
         [
           "ghost",
