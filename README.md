@@ -1,21 +1,44 @@
-# Mario M Sport — private 540i xDrive app
+# Mario Cluster — BMW 540i xDrive
 
-Angular M Sport-inspired gauges with Rainbow Road perimeter bands and hand-drawn vector character badges. Eco Pro selects Luigi; Comfort and Adaptive select Mario; Sport and Sport Plus select Bowser. The read-only FES driving-mode signal selects the character. Missing or unknown modes show a neutral badge and an unavailable label. Speedometer: 0–200 mph. Tachometer: 0–8000 RPM. Gear, oil and coolant appear only when received. Values older than three seconds become unavailable. No demo data is used in the vehicle app.
+Instrument-cluster theme app derived from bimmer-lab/apps, using cluster-render. Version 0.3.0 changes the output target from the earlier center-screen app to the actual instrument cluster. This is owner-VIN paired and starts Off.
 
-## Status
-Source ready; not tested on the owner’s MGU. Version 0.2.0 is an experimental source-built app, not a verified vehicle release. This runs on the CENTER iDrive display; it does not replace, patch or cover the factory instrument cluster or its safety indicators. The 200 mph scale does not change any vehicle speed limiter.
+## Selections
 
-## Private use
-The repository is private. The app checks a SHA-256 hash of the VIN supplied by MainApp at launch and fails closed if absent or different. The complete VIN is not stored in source. This is a convenience vehicle check, not cryptographic licensing: an owner with source access or a modified launcher can bypass it. No remote VIN transmission, no telemetry upload and no tokens are embedded.
+Each uses the supplied reference JPEG's actual character pixels, cropped as portrait tiles, with nearest-neighbor scaling. The original portrait background is retained so the character artwork is not regenerated or redrawn. JPEG compression in the supplied image remains.
 
-## Installation from your phone / car
-Private repository authorization in MGU Store must be confirmed before installation. Do not make this repository public to work around access. The MGU Store GitHub App must be allowed access to this repository. Once private-source access is working, add `gladiator175/mario-mgu-gauges` under Store Sources, then install Mario M Sport. Dependencies are idrive7-renderd >= 2.1.7 and mgu-inputgate >= 1.0.0 from their trusted source. Store builds the app using the SDK already on the owner’s unit; no BMW SDK is distributed here.
+| Selection | Characters |
+| --- | --- |
+| Mario | Mario, Fire Mario |
+| Luigi | Luigi, Fire Luigi |
+| Princesses | Peach, Daisy |
+| Toad Duo | Red Toad, Blue Toad |
+| Bowser | Bowser, Shy Guy |
+| Ghosts & enemies | Boo, Goomba, Piranha Plant |
+| Koopas | Green Koopa, Red Koopa, Kamek |
+| Sky | Lakitu, Birdo |
+| Castle | Thwomp, Pokey, Spiny |
 
-## Data compatibility
-Read-only SOME/IP subscriptions use the upstream kit’s documented BMW scales: speed = raw × 0.015625 km/h, divided by 1.609344 for mph; RPM = raw × 0.25; temperatures = raw − 48 C. These are firmware signals, not blanket access to every DME value. Unsupported fields remain unavailable. No diagnostics, flashing, coding, fault clearing or DME writes are performed. Firmware compatibility and actual values must be checked in the car while parked.
+Every selection uses angular Sport-style speed and RPM brackets with Rainbow Road bands, a 0–200 mph speed scale in US units, vehicle speed/RPM, gear and temperature readouts. Settings and layout slots are inherited from the upstream engine. Native BMW bottom-strip space is not covered by the layouts. This has not been verified on the owner's vehicle; visual and warning-display behavior must be checked in the car.
 
-## Preview and checks
-Application source, preview, tests and the pinned kit are in `source.zip`. Extract it to inspect or edit them. The root `build.py` expands this bundle for the Store automatically. Open `preview/index.html` from the extracted source for a browser-only simulated preview with speed/RPM sliders. It cannot read the car and cannot activate the installed app. Run `node tests/model.test.js` and `node tests/runtime.test.js`. Twenty native render states were checked: every character mode, zero/maximum/missing values and locked screens. JavaScript syntax was checked locally; no write-enabled CI workflow is installed. On-car packaging requires the owner-provided SDK and the unit’s interface catalog; No hardware test has been performed.
+## Installation — phone and car only
 
-## Upstream attribution
-The MGU app kit and build tools are copied from hexlay/idrive7-custom-apps at commit 03e7912ff5d8972a1e9648e846b70b604dbad935. Upstream licensing is preserved in LICENSE, LICENSE.MIT and the kit files. The reference apps are not copied. Gauge application source and vector artwork are newly authored for this project. Nintendo and BMW trademarks belong to their owners; no affiliation is claimed.
+1. In the already-installed Cluster Themes app, select Off before using Mario Cluster. Do not run two cluster themes together.
+2. Keep cluster-render installed from robertnisipeanu/idrive-apps; this project declares cluster-render >= 0.5.1. MGU Store's source builds also need its Python and deploy components.
+3. Refresh the gladiator175/mario-mgu-gauges source, following the main branch. Install/update **Mario Cluster 0.3.0**. This replaces the earlier Mario M Sport app under the same application id.
+4. Open Mario Cluster from iDrive's apps menu. Press **Mario cluster On / Off**, or use All settings → Mario cluster On / Off. Off releases the theme layers; the factory display returns.
+5. Pick a character selection. To assign them by drive mode, enable **Change with SPORT / COMFORT / ECO PRO** and choose In Comfort, In Sport and In Eco Pro. Defaults are Mario, Bowser and Luigi respectively. The master switch remains Off until the owner turns it on.
+6. Demo data defaults Off. The theme keeps running after leaving its center-screen control page while enabled, like the original Cluster Themes app.
+
+No factory cluster firmware is flashed or coded by this app. It uses the existing cluster-render overlay interface, inherits upstream vehicle-state guards, and reads vehicle signals. A missing or different launch VIN prevents the renderer from starting. This is a convenience pairing check, not tamper-proof licensing: the repository is public and the code can be modified.
+
+## Source and validation
+
+Source is in source.zip; build.py extracts it and calls the pinned kit's builder with the SDK supplied locally by MGU Store. No BMW SDK, bench stub SDK, compiled app.js, firmware or prebuilt install bundle is distributed. Unzip source.zip to inspect the source. The reference image is at art/reference.jpeg; portrait pixels and source rectangles are under apps/mario_msport/hud/art.
+
+The source was packaged successfully using the upstream bench SDK stub **only for local build verification**. That stub and all resulting test artifacts are excluded from source.zip. Tests/check-cluster.js (lowercase tests/) verifies the actual panel target, default Off and demo Off, master-switch logic, drive-mode choices, release guards, nine valid layouts, bottom-strip bounds, 1–3-character rule, exact portrait source pixels, and layer/pixel budgets. All nine minimal packed plans use four layers and less than 9 MiB of the renderer's 16 MiB image budget. Another app's image memory shares that budget.
+
+The upstream shader-budget check reports no known crash threshold exceeded. Shader compilation and live compositor tests could not run here: glslangValidator is unavailable and this environment rejects Unix listener sockets. This is not an on-car validation or a guarantee of defect-free operation. First vehicle check must be while parked, and Off must restore the stock display.
+
+## Attribution and licences
+
+Engine, kit, shared files, original Sport geometry, center-screen control page and bench tools adapted from **bimmer-lab/apps @ ab81cee4d77859b531b21a118772c6b031455b78**. The kit has its own MIT attribution; shared/cluster_render_client.js retains MPL-2.0 and its original author copyright. Existing NOTICE and licence files are preserved. Nintendo character artwork supplied by the owner is not licensed under the code's MIT licence. Nintendo and BMW marks belong to their respective owners; this project is not affiliated with either company.

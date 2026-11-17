@@ -3,6 +3,7 @@
 import pathlib,zipfile,subprocess,sys,shutil,os
 root=pathlib.Path(__file__).resolve().parent
 work=root/'.mario-build'
+if work.exists(): shutil.rmtree(work)
 work.mkdir(exist_ok=True)
 with zipfile.ZipFile(root/'source.zip') as z:
     for item in z.infolist():
