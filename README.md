@@ -1,5 +1,7 @@
 # Mario Cluster — BMW 540i xDrive
 
+Version **0.4.10** offers Rainbow Road and model badges in antialiased rainbow Super Mario 64 lettering across all eleven themes. Rainbow Road is the default. BMW lettering applies to compatible model badges, and None hides the badge.
+
 Version **0.4.9** extends engine-off display to BMW accessory state 5 while the cluster display service is available. The app still releases the theme when drive readiness ends and can reapply it when accessory mode is reported.
 
 Version **0.4.8** removes automatic drive-mode theme switching and its assignment controls, leaving a single theme picker. It also fixes the store package path: the build uses the store-selected manifest and icon, checks the package identity, and always supplies `dist/mario_msport.tgz`. This avoids a version-expanded output filename mismatch.
@@ -65,7 +67,7 @@ The full-width scene covers only y=0..659 of the 1920×720 cluster. No new overl
 ## Installation
 
 1. Turn any other Cluster Themes app Off first. Keep `cluster-render >= 0.5.1` installed.
-2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.9**.
+2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.10**.
 3. Open the app and enable **Mario cluster On / Off** while parked.
 4. Pick your theme. It stays selected across drive modes.
 5. Verify speed/RPM readability, factory warnings, and that Off restores the stock display.
