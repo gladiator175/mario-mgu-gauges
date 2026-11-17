@@ -2,6 +2,8 @@
 
 Instrument-cluster theme app derived from bimmer-lab/apps, using cluster-render. Version 0.3.0 changes the output target from the earlier center-screen app to the actual instrument cluster. This is owner-VIN paired and starts Off.
 
+![Character selection preview](character-selections.png)
+
 ## Selections
 
 Each uses the supplied reference JPEG's actual character pixels, cropped as portrait tiles, with nearest-neighbor scaling. The original portrait background is retained so the character artwork is not regenerated or redrawn. JPEG compression in the supplied image remains.
