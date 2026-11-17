@@ -2,7 +2,7 @@
   "id": "mario_msport",
   "title": "Mario Cluster",
   "description": "Continuous original pixel-art Mario worlds, drive-mode backgrounds and Rainbow Road cluster gauges.",
-  "version": "0.4.5",
+  "version": "0.4.6",
   "vendor": "custom",
   "loggingId": "OAMR",
   "iconGlyph": "CLU",
@@ -1242,7 +1242,8 @@
     "engine": {
       "torqueNm": 450,
       "powerKw": 250
-    }
+    },
+    "rpmFilterMs": 40
   },
   "keepRunning": true
 }
