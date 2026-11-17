@@ -1,5 +1,11 @@
 # Mario Cluster — BMW 540i xDrive
 
+Version **0.4.5** adds **Mario Sky**, a separate sky-and-floating-bricks theme without Bowser. Both existing Bowser backgrounds stay unchanged. Every one of the eleven themes now uses antialiased Super Mario 64-style RPM/mph labels and the approved pixel mushroom A immediately left of the small RPM lettering, about 25% taller than the label. Gothic speed/RPM numbers, live rainbow fills, coolant/oil bars and midpoint ticks are retained.
+
+![Mario Sky with universal SM64 labels and mushroom A](mario-sky-only-045.png)
+
+![Dark Bowser with the same universal gauge details](mario-dark-045.png)
+
 Version **0.4.4** adds two choices: **Bowser Face — Sky** and **Bowser Face — Dark**. Sky expands the black pocket up to the inner MPH outline above and beside Bowser, matching the marked reference. Dark has no sky or bricks. Both retain live rainbow fills, smaller gothic numerals, coolant in the blue strip, oil in the red strip, and the coolant midpoint marker matching fuel.
 
 ![Bowser Face — Sky](bowser-sky-preview.png)
@@ -38,14 +44,14 @@ Version **0.4.0** introduced continuous original pixel-art Mario worlds behind t
 | Sky | Lakitu, Birdo | Airy clouds over distant mountains |
 | Castle | Thwomp, Pokey, Spiny | Starry stone-castle landscape |
 
-Fresh installs enable **Change with SPORT / COMFORT / ECO PRO**, with Comfort → Mario, Sport/Sport Plus → Bowser, and Eco Pro → Luigi. Saved preferences remain in effect on an update: if automatic changes were previously Off, enable the setting. Each mode can be assigned any of the ten choices, or Off. Manual selection remains available with automatic mode selection Off.
+Fresh installs enable **Change with SPORT / COMFORT / ECO PRO**, with Comfort → Mario, Sport/Sport Plus → Bowser, and Eco Pro → Luigi. Saved preferences remain in effect on an update: if automatic changes were previously Off, enable the setting. Each mode can be assigned any of the eleven choices, or Off. Manual selection remains available with automatic mode selection Off.
 
 The full-width scene covers only y=0..659 of the 1920×720 cluster. No new overlay extends into the native bottom 60 pixels. Gauges and readouts render above the artwork; smooth navy shading behind speed/RPM supports contrast. Actual warning visibility and contrast must still be verified on the vehicle.
 
 ## Installation
 
 1. Turn any other Cluster Themes app Off first. Keep `cluster-render >= 0.5.1` installed.
-2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.4**.
+2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.5**.
 3. Open the app and enable **Mario cluster On / Off** while parked.
 4. Enable **Change with SPORT / COMFORT / ECO PRO** if needed, then assign the three mode backgrounds in All settings.
 5. Verify speed/RPM readability, factory warnings, and that Off restores the stock display.
@@ -62,7 +68,7 @@ The shipped source is `source.zip`. `build.py` extracts it and calls the pinned 
 
 Unzip source.zip to inspect the source. `tools/generate-scenes.py` reproduces the eight unchanged 0.4.0 pixel compositions with Pillow. `tools/prepare-bowser-face.py` prepares the supplied Bowser photograph from `art/source-backgrounds/bowser-face.png`; only frame cropping, aspect-preserving nearest-neighbor scaling and the perimeter fade are applied. Native 960×330 RGBA scene textures upscale to 1920×660 behind the gauges. The texture dimensions, actual upload byte count, original composition metadata, default settings, drive-mode assignments, master switch, foreground ordering, reserved bottom strip and shutdown guard are checked by `tests/check-cluster.js` after building.
 
-All ten minimum packed plans use three layers and 10.25 MiB of double-buffered image memory, including the scene texture, under the renderer's eight-layer per-connection and 16 MiB shared image budgets. Other apps share this image budget.
+All eleven minimum packed plans use four layers and 10.25 MiB of double-buffered image memory, including the scene texture, under the renderer's eight-layer per-connection and 16 MiB shared image budgets. Other apps share this image budget.
 
 Local source packaging was verified with the upstream bench SDK stub, excluded from the source bundle and all published files. This is not an on-car validation. The shader-budget checker reports no known crash threshold exceeded. The actual gauge shader compiled and rendered locally through EGL/OpenGL ES (Mesa), and the preview combines that shader with the actual text glyphs and background asset. This does not verify the vehicle's compositor or warning-display behavior. `python tests/check-bowser-source.py` checks source hashes, exact sampled RGB in the unfeathered interior, exact source sky outside the face and the circular fade into sky.
 
@@ -71,3 +77,5 @@ The 0.3.1 fix remains: no unused HmiMediaState manifest entry or runtime subscri
 ## Attribution
 
 Engine, kit, shared code, original Sport geometry and center-screen controls derive from `bimmer-lab/apps @ ab81cee4d77859b531b21a118772c6b031455b78`. Existing notices and licences are preserved. `shared/cluster_render_client.js` retains MPL-2.0 and its author copyright. The eight retained 0.4.0 scenes are original code-drawn fan artwork. The 0.4.1 Bowser selection uses the owner-supplied bead-art face photograph, without redrawing its interior. The source photograph is included only to make the crop, scale and fade reproducible. Nintendo characters and BMW marks belong to their respective owners. This project is unaffiliated with Nintendo or BMW.
+
+Unit-label font: [Super Mario 64 by Alex Solis](https://www.dafont.com/super-mario-64.font), listed 100% Free with author permission to use. The mushroom is the approved transparent pixel option A. `tools/prepare-045.py` reproduces the new assets; `tests/check-universal-labels.js` checks every theme for unclipped antialiased labels, full-color transparency and placement.
