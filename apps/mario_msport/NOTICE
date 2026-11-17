@@ -172,3 +172,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 Mario Cluster modifications, 2026. Cluster engine and Sport layout adapted from bimmer-lab/apps (MIT), pinned commit recorded in README. Supplied character reference art is not covered by the code licence; Nintendo characters belong to Nintendo. cluster_render_client.js remains MPL-2.0.
+
+0.4.0 scene compositions
+------------------------
+Original code-drawn pixel fan artwork by tools/generate-scenes.py replaces cropped reference portraits. Nintendo character rights remain with Nintendo. Existing third-party code and font notices above remain in effect.
