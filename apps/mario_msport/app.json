@@ -2,7 +2,7 @@
   "id": "mario_msport",
   "title": "Mario Cluster",
   "description": "Continuous original pixel-art Mario worlds, drive-mode backgrounds and Rainbow Road cluster gauges.",
-  "version": "0.4.9",
+  "version": "0.4.10",
   "vendor": "custom",
   "loggingId": "OAMR",
   "iconGlyph": "CLU",
@@ -686,11 +686,15 @@
       "key": "badge",
       "label": "Badge",
       "type": "choice",
-      "default": "none",
+      "default": "Rainbow Road",
       "options": [
         [
           "none",
           "None"
+        ],
+        [
+          "Rainbow Road",
+          "Rainbow Road"
         ],
         [
           "128ti",
