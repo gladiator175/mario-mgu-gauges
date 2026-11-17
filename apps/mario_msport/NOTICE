@@ -180,3 +180,7 @@ Original code-drawn pixel fan artwork by tools/generate-scenes.py replaces cropp
 0.4.1 Bowser face background
 --------------------------
 The owner-supplied Bowser bead-art photograph is retained in art/source-backgrounds/bowser-face.png and prepared by tools/prepare-bowser-face.py using frame cropping, nearest-neighbor scaling and perimeter feathering only. No artwork licence is inferred or granted by the code licence. Nintendo character rights remain with Nintendo; source photograph rights remain with its rights holder.
+
+Numeral font: UnifrakturCook Bold, Peter Wiegel, SIL Open Font License 1.1.
+Font source and full licence: art/fonts/UnifrakturCook-Bold.ttf and art/fonts/OFL.txt.
+Espada-inspired presentation; not an official Bleach typeface.
