@@ -2,7 +2,7 @@
   "id": "mario_msport",
   "title": "Mario Cluster",
   "description": "Instrument-cluster Rainbow Road themes with source-image pixel-art characters, drive-mode selections and Off.",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "vendor": "custom",
   "loggingId": "OAMR",
   "iconGlyph": "CLU",
@@ -78,11 +78,6 @@
       "dataDisplayGearbox": "s",
       "controlDisplayMSystems": "rs",
       "_optional": "S or M next to the gear; controlDisplayMSystems: an M car's drive mode (issue #8)"
-    },
-    "de.bmw.infotainment.hmi.hmimediastate.HmiMediaState": {
-      "playerMetadata": "rs",
-      "trackProgress": "rs",
-      "_optional": "now playing (title, artist, progress) in the Vector theme's music panel"
     },
     "de.bmw.infotainment.vehicle.TPMS": {
       "statusTyrePressure": "rs",
