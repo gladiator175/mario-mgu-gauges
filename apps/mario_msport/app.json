@@ -1,0 +1,21 @@
+{
+  "id": "mario_msport",
+  "title": "Mario M Sport",
+  "description": "Private 540i xDrive M Sport-inspired gauges, 0–200 mph and live RPM.",
+  "version": "0.1.0",
+  "vendor": "gladiator175",
+  "loggingId": "OAMR",
+  "iconGlyph": "speed",
+  "mguHmi": [
+    "ID7"
+  ],
+  "screens": [
+    {
+      "name": "MAIN",
+      "kind": "canvas",
+      "title": "Mario M Sport",
+      "buttons": []
+    }
+  ],
+  "settings": []
+}
