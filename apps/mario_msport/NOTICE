@@ -176,3 +176,7 @@ Mario Cluster modifications, 2026. Cluster engine and Sport layout adapted from 
 0.4.0 scene compositions
 ------------------------
 Original code-drawn pixel fan artwork by tools/generate-scenes.py replaces cropped reference portraits. Nintendo character rights remain with Nintendo. Existing third-party code and font notices above remain in effect.
+
+0.4.1 Bowser face background
+--------------------------
+The owner-supplied Bowser bead-art photograph is retained in art/source-backgrounds/bowser-face.png and prepared by tools/prepare-bowser-face.py using frame cropping, nearest-neighbor scaling and perimeter feathering only. No artwork licence is inferred or granted by the code licence. Nintendo character rights remain with Nintendo; source photograph rights remain with its rights holder.
