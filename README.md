@@ -1,5 +1,7 @@
 # Mario Cluster — BMW 540i xDrive
 
+Version **0.4.8** removes automatic drive-mode theme switching and its assignment controls, leaving a single theme picker. It also fixes the store package path: the build uses the store-selected manifest and icon, checks the package identity, and always supplies `dist/mario_msport.tgz`. This avoids a version-expanded output filename mismatch.
+
 Version **0.4.7** changes the app launcher and store icon to the same approved transparent mushroom A used next to RPM. It is centered at 120 × 120 pixels inside the existing 140 × 140 icon, preserving crisp pixel edges with a 10-pixel transparent margin. Gauge artwork and behavior are unchanged.
 
 Version **0.4.6** updates the slim fuel and temperature bars across all eleven themes with a satin silver bevel and chamfered ends. Both fixed midpoint pointers sit outside their bars and point inward toward the bar, matching the approved A design. Bar positions, width, live fill mapping and all temperature behavior remain unchanged; this release does not implement an OEM combined-temperature or center-hold map.
@@ -54,16 +56,16 @@ Version **0.4.0** introduced continuous original pixel-art Mario worlds behind t
 | Sky | Lakitu, Birdo | Airy clouds over distant mountains |
 | Castle | Thwomp, Pokey, Spiny | Starry stone-castle landscape |
 
-Fresh installs enable **Change with SPORT / COMFORT / ECO PRO**, with Comfort → Mario, Sport/Sport Plus → Bowser, and Eco Pro → Luigi. Saved preferences remain in effect on an update: if automatic changes were previously Off, enable the setting. Each mode can be assigned any of the eleven choices, or Off. Manual selection remains available with automatic mode selection Off.
+Choose a theme in the single **Theme** picker. Automatic drive-mode switching and the Comfort/Sport/Eco theme assignments have been removed; saved assignments from older versions are ignored.
 
 The full-width scene covers only y=0..659 of the 1920×720 cluster. No new overlay extends into the native bottom 60 pixels. Gauges and readouts render above the artwork; smooth navy shading behind speed/RPM supports contrast. Actual warning visibility and contrast must still be verified on the vehicle.
 
 ## Installation
 
 1. Turn any other Cluster Themes app Off first. Keep `cluster-render >= 0.5.1` installed.
-2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.7**.
+2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.8**.
 3. Open the app and enable **Mario cluster On / Off** while parked.
-4. Enable **Change with SPORT / COMFORT / ECO PRO** if needed, then assign the three mode backgrounds in All settings.
+4. Pick your theme. It stays selected across drive modes.
 5. Verify speed/RPM readability, factory warnings, and that Off restores the stock display.
 
 ## Engine-off display

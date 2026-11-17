@@ -15,7 +15,7 @@
         "{id}"
       ],
       "sdk": "oap-sdk",
-      "output": "dist/{id}@{version}.tgz",
+      "output": "dist/{id}.tgz",
       "shared": [
         "source.zip",
         "build.py",
