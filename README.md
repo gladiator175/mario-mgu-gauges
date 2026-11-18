@@ -1,5 +1,7 @@
 # Mario Cluster — BMW 540i xDrive
 
+Version **0.4.26** keeps Boo at a steady 30 FPS target throughout startup and normal operation.
+
 Version **0.4.25** starts Boo animation around 30 FPS for three seconds when the scene loads or the engine starts, then returns to the 60 FPS target.
 
 Version **0.4.24** rounds the Boo routes and keeps movement even across waypoints. The animation clock limits displacement after a stalled frame.
@@ -97,7 +99,7 @@ The full-width scene covers only y=0..659 of the 1920×720 cluster. No new overl
 ## Installation
 
 1. Turn any other Cluster Themes app Off first. Keep `cluster-render >= 0.5.1` installed.
-2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.25**.
+2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.26**.
 3. Open the app and enable **Mario cluster On / Off** while parked.
 4. Pick your theme. It stays selected across drive modes.
 5. Verify speed/RPM readability, factory warnings, and that Off restores the stock display.
