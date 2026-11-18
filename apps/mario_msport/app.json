@@ -2,7 +2,7 @@
   "id": "mario_msport",
   "title": "Mario Cluster",
   "description": "Continuous original pixel-art Mario worlds, drive-mode backgrounds and Rainbow Road cluster gauges.",
-  "version": "0.4.15",
+  "version": "0.4.16",
   "vendor": "custom",
   "loggingId": "OAMR",
   "iconGlyph": "CLU",
@@ -161,7 +161,7 @@
         ],
         [
           "ghost",
-          "Boo, Goomba & Piranha"
+          "Boo — Dark"
         ],
         [
           "koopas",
