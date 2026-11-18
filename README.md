@@ -1,5 +1,9 @@
 # Mario Cluster — BMW 540i xDrive
 
+Version **0.4.13** updates the speed and RPM digits and gauge fills when BMW sends a new sample. Live RPM uses the latest reading directly, with 50 RPM rounding for the digits. The existing 20 Hz timer continues to update other widgets and handle demo mode. HUD synchronization still requires an on-car comparison.
+
+Version **0.4.12** adds the color-cycling Super Mario logo to Badge and the softly pulsing red Bowser emblem to Center Symbol. The center symbol defaults to Off and yields to in-theme navigation.
+
 Version **0.4.11** offers Rainbow Road as the sole badge, with filled, rounded SM64 lettering and a left-to-right rainbow animation.
 
 Version **0.4.10** offers Rainbow Road and model badges in antialiased rainbow Super Mario 64 lettering across all eleven themes. Rainbow Road is the default. BMW lettering applies to compatible model badges, and None hides the badge.
@@ -69,7 +73,7 @@ The full-width scene covers only y=0..659 of the 1920×720 cluster. No new overl
 ## Installation
 
 1. Turn any other Cluster Themes app Off first. Keep `cluster-render >= 0.5.1` installed.
-2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.11**.
+2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.13**.
 3. Open the app and enable **Mario cluster On / Off** while parked.
 4. Pick your theme. It stays selected across drive modes.
 5. Verify speed/RPM readability, factory warnings, and that Off restores the stock display.
