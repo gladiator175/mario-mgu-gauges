@@ -1,5 +1,7 @@
 # Mario Cluster — BMW 540i xDrive
 
+Version **0.4.31** uses six Boo ghost routes while stationary in accessory mode with the engine off. All eight routes return with live RPM or movement. The retained ghosts use their original paths, fades, and 30 FPS target.
+
 Version **0.4.30** stops subscribing to G-force signals and removes live trip, average-speed and 0–60 tracking. The main update loop runs every 250 ms while stationary with the engine off in accessory or ignition-on mode. Live RPM or vehicle movement restores the 50 ms loop. Boo keeps its separate 30 FPS animation target.
 
 Version **0.4.29** refreshes speed and RPM at up to four times per second with the engine off and resumes fast updates as soon as RPM is detected. Static themes skip the animation timer, and Boo keeps its 30 FPS target. Bowser Face — Dark restores the original black outline in Mario Sky and Night Sky.
@@ -106,7 +108,7 @@ The full-width scene covers only y=0..659 of the 1920×720 cluster. No new overl
 ## Installation
 
 1. Turn any other Cluster Themes app Off first. Keep `cluster-render >= 0.5.1` installed.
-2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.30**.
+2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.31**.
 3. Open the app and enable **Mario cluster On / Off** while parked.
 4. Pick your theme. It stays selected across drive modes.
 5. Verify speed/RPM readability, factory warnings, and that Off restores the stock display.
