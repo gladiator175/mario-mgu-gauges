@@ -1,5 +1,8 @@
 # Mario Cluster — BMW 540i xDrive
 
+Version **0.4.28** adds the **Background** tab for **Boo — Dark** and **Bowser Face — Dark**. **Mario Sky** fills the upper sky with more clouds. **Night Sky** has a denser star field, a glowing white pixel-art moon, and alternating blue and gold shooting stars every 30 seconds. **Theme Default** restores the black backdrop. Boo keeps a 30 FPS target, clears smaller regions between frames, and pauses diagnostic polling in accessory mode. In-car animation timing has not been measured.
+
+
 Version **0.4.26** keeps Boo at a steady 30 FPS target throughout startup and normal operation.
 
 Version **0.4.25** starts Boo animation around 30 FPS for three seconds when the scene loads or the engine starts, then returns to the 60 FPS target.
