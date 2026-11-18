@@ -1,5 +1,7 @@
 # Mario Cluster — BMW 540i xDrive
 
+Version **0.4.24** rounds the Boo routes and keeps movement even across waypoints. The animation clock limits displacement after a stalled frame.
+
 Version **0.4.23** fixes startup on the iDrive Node 8 runtime by removing unsupported syntax in the Boo animation clock.
 
 Version **0.4.22** moves mushroom A beside the speed unit at screen center, removes the standalone RPM lettering, and prefixes the bottom gear number with M in manual mode across all themes. Boo also waits for the renderer to clear its queue and limits motion jumps after a stalled frame.
@@ -93,7 +95,7 @@ The full-width scene covers only y=0..659 of the 1920×720 cluster. No new overl
 ## Installation
 
 1. Turn any other Cluster Themes app Off first. Keep `cluster-render >= 0.5.1` installed.
-2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.23**.
+2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.24**.
 3. Open the app and enable **Mario cluster On / Off** while parked.
 4. Pick your theme. It stays selected across drive modes.
 5. Verify speed/RPM readability, factory warnings, and that Off restores the stock display.
