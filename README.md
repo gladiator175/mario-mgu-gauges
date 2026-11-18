@@ -1,5 +1,7 @@
 # Mario Cluster — BMW 540i xDrive
 
+Version **0.4.18** paints the eight Boo — Dark ghosts into the background behind the RPM digits without an extra compositor layer. MPH digit transitions finish within 16 ms after a new sample, and RPM digits use 10-RPM increments. On-car timing and visibility remain unverified.
+
 Version **0.4.17** adds eight animated pixel ghosts to Boo — Dark. The ghosts fade at the end of each route, reappear at different positions, and pass behind the RPM digits. Right-side routes end before the RPM bar.
 
 Version **0.4.16** replaces the Ghosts theme with Boo — Dark. The mirrored Boo sits on black behind the MPH gauge in the Dark Bowser position. Existing Ghosts selections open Boo — Dark automatically.
@@ -81,7 +83,7 @@ The full-width scene covers only y=0..659 of the 1920×720 cluster. No new overl
 ## Installation
 
 1. Turn any other Cluster Themes app Off first. Keep `cluster-render >= 0.5.1` installed.
-2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.17**.
+2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.18**.
 3. Open the app and enable **Mario cluster On / Off** while parked.
 4. Pick your theme. It stays selected across drive modes.
 5. Verify speed/RPM readability, factory warnings, and that Off restores the stock display.
