@@ -2,7 +2,7 @@
   "id": "mario_msport",
   "title": "Mario Cluster",
   "description": "Continuous original pixel-art Mario worlds, drive-mode backgrounds and Rainbow Road cluster gauges.",
-  "version": "0.4.26",
+  "version": "0.4.28",
   "vendor": "custom",
   "loggingId": "OAMR",
   "iconGlyph": "CLU",
@@ -109,6 +109,13 @@
     }
   ],
   "settings": [
+    {
+      "key": "sceneBackground",
+      "label": "Background",
+      "type": "choice",
+      "default": "stock",
+      "options": [["stock", "Theme default"], ["night_sky", "Night Sky"], ["mario_sky", "Mario Sky"]]
+    },
     {
       "key": "enabled",
       "label": "Mario cluster On / Off",
