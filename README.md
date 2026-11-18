@@ -1,5 +1,7 @@
 # Mario Cluster — BMW 540i xDrive
 
+Version **0.4.16** replaces the Ghosts theme with Boo — Dark. The mirrored Boo sits on black behind the MPH gauge in the Dark Bowser position. Existing Ghosts selections open Boo — Dark automatically.
+
 Version **0.4.15** gives selected Super Mario letters a slow brightness-only glow in their original colors, softens the red Bowser pulse, and clears both overlays immediately when deselected. Both animations use a 12-second cycle.
 
 Version **0.4.14** animates small live speed and RPM changes in steps of 1 MPH (1 km/h in metric) and 50 RPM. The first step is immediate, with up to 32 ms to reach the newest reading. Larger changes go straight to the latest value. Gauge fills continue responding directly to BMW samples. On-car timing against the factory HUD remains unverified.
@@ -65,7 +67,7 @@ Version **0.4.0** introduced continuous original pixel-art Mario worlds behind t
 | Princesses | Peach, Daisy | Pastel sky and twin princess castles |
 | Toad Duo | Red Toad, Blue Toad | Cloudy Mushroom Kingdom hills |
 | Bowser | Supplied Bowser face | Feathered face on the MPH side; otherwise black |
-| Ghosts | Boo, Goomba, Piranha Plant | Haunted twilight houses and stars |
+| Boo — Dark | Boo | Mirrored Boo behind MPH on black |
 | Koopas | Green Koopa, Red Koopa, Kamek | Pipe-world landscape |
 | Sky | Lakitu, Birdo | Airy clouds over distant mountains |
 | Castle | Thwomp, Pokey, Spiny | Starry stone-castle landscape |
@@ -77,7 +79,7 @@ The full-width scene covers only y=0..659 of the 1920×720 cluster. No new overl
 ## Installation
 
 1. Turn any other Cluster Themes app Off first. Keep `cluster-render >= 0.5.1` installed.
-2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.15**.
+2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.16**.
 3. Open the app and enable **Mario cluster On / Off** while parked.
 4. Pick your theme. It stays selected across drive modes.
 5. Verify speed/RPM readability, factory warnings, and that Off restores the stock display.
