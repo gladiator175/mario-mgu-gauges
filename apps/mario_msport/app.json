@@ -2,7 +2,7 @@
   "id": "mario_msport",
   "title": "Mario Cluster",
   "description": "Continuous original pixel-art Mario worlds, drive-mode backgrounds and Rainbow Road cluster gauges.",
-  "version": "0.4.17",
+  "version": "0.4.18",
   "vendor": "custom",
   "loggingId": "OAMR",
   "iconGlyph": "CLU",
@@ -149,11 +149,11 @@
         ],
         [
           "bowser",
-          "Bowser Face — Sky"
+          "Bowser Face \u2014 Sky"
         ],
         [
           "bowser_dark",
-          "Bowser Face — Dark"
+          "Bowser Face \u2014 Dark"
         ],
         [
           "mario_sky",
@@ -161,7 +161,7 @@
         ],
         [
           "ghost",
-          "Boo — Dark"
+          "Boo \u2014 Dark"
         ],
         [
           "koopas",
@@ -191,11 +191,11 @@
       "options": [
         [
           "us",
-          "mph, °F, psi"
+          "mph, \u00b0F, psi"
         ],
         [
           "metric",
-          "km/h, °C, bar"
+          "km/h, \u00b0C, bar"
         ]
       ]
     },
@@ -553,7 +553,7 @@
       "key": "warnOil",
       "label": "Oil temperature warning",
       "type": "number",
-      "unit": "°C",
+      "unit": "\u00b0C",
       "default": 130,
       "steps": [
         0,
@@ -572,7 +572,7 @@
       "key": "warnCoolant",
       "label": "Coolant temperature warning",
       "type": "number",
-      "unit": "°C",
+      "unit": "\u00b0C",
       "default": 115,
       "steps": [
         0,
