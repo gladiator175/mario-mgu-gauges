@@ -1,6 +1,6 @@
 # Mario Cluster — BMW 540i xDrive
 
-Version **0.4.38** keeps theme, background, badge and Waze controls. Speed and RPM request fresh samples every 100 ms; oil and coolant use the car temperature notifications. Vehicle condition is used for the shutdown guard.
+Version **0.4.39** requests fresh speed and RPM samples every 100 ms while the cluster theme is enabled, the car is drive-ready, and the engine is turning. Oil and coolant use the car temperature notifications. Vehicle condition is used for the shutdown guard.
 Version **0.4.37** restores the previous Boo redraw grouping and logs timing when frames run late, paint slowly, or wait for the renderer. Look for `Boo timing (5s)` in the Mario Cluster app log.
 
 Version **0.4.36** reduces the Boo scene redraw area and uses six ghost routes at 30 FPS with the engine on or off.
@@ -119,7 +119,7 @@ The full-width scene covers only y=0..659 of the 1920×720 cluster. No new overl
 ## Installation
 
 1. Turn any other Cluster Themes app Off first. Keep `cluster-render >= 0.5.1` installed.
-2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.38**.
+2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.39**.
 3. Open the app and enable **Mario cluster On / Off** while parked.
 4. Pick your theme. It stays selected across drive modes.
 5. Verify speed/RPM readability, factory warnings, and that Off restores the stock display.
