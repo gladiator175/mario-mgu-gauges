@@ -1,6 +1,6 @@
 # Mario Cluster — BMW 540i xDrive
 
-Version **0.4.35** blends the lower blue in all four bright Mario Sky backgrounds to match the upper sky shade.
+Version **0.4.36** reduces the Boo scene redraw area and uses six ghost routes at 30 FPS with the engine on or off.
 
 Version **0.4.34** restores the Super Mario badge glow from 0.4.32. The 30 FPS Boo animation skips painting while the renderer is busy and resets frame timing after a substantial delay.
 
@@ -116,7 +116,7 @@ The full-width scene covers only y=0..659 of the 1920×720 cluster. No new overl
 ## Installation
 
 1. Turn any other Cluster Themes app Off first. Keep `cluster-render >= 0.5.1` installed.
-2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.35**.
+2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.36**.
 3. Open the app and enable **Mario cluster On / Off** while parked.
 4. Pick your theme. It stays selected across drive modes.
 5. Verify speed/RPM readability, factory warnings, and that Off restores the stock display.
