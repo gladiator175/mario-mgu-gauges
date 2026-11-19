@@ -1,5 +1,7 @@
 # Mario Cluster — BMW 540i xDrive
 
+Version **0.4.41** sources the top clouds from the sky artwork so Mario Sky contains no Bowser artwork.
+
 Version **0.4.40** gives daytime sky backgrounds a soft oval fade and adds matching top clouds to Mario Sky and Bowser Sky. The bright Mario-style skies use a consistent darker blue.
 
 Version **0.4.39** requests fresh speed and RPM samples every 100 ms while the cluster theme is enabled, the car is drive-ready, and the engine is turning. Oil and coolant use the car temperature notifications. Vehicle condition is used for the shutdown guard.
@@ -121,7 +123,7 @@ The full-width scene covers only y=0..659 of the 1920×720 cluster. No new overl
 ## Installation
 
 1. Turn any other Cluster Themes app Off first. Keep `cluster-render >= 0.5.1` installed.
-2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.40**.
+2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.41**.
 3. Open the app and enable **Mario cluster On / Off** while parked.
 4. Pick your theme. It stays selected across drive modes.
 5. Verify speed/RPM readability, factory warnings, and that Off restores the stock display.
