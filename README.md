@@ -1,5 +1,7 @@
 # Mario Cluster — BMW 540i xDrive
 
+Version **0.4.44** updates the digital speed display in 1 mph steps and uses the HUD speed signal when available.
+
 Version **0.4.42** restores the dimmed original daytime sky gradient with the approved oval fade. Night Sky retains its original moon artwork.
 
 Version **0.4.41** sources the top clouds from the sky artwork so Mario Sky contains no Bowser artwork.
@@ -125,7 +127,7 @@ The full-width scene covers only y=0..659 of the 1920×720 cluster. No new overl
 ## Installation
 
 1. Turn any other Cluster Themes app Off first. Keep `cluster-render >= 0.5.1` installed.
-2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.42**.
+2. Refresh `gladiator175/mario-mgu-gauges`, following `main`, in MGU Store. Update **Mario Cluster 0.4.44**.
 3. Open the app and enable **Mario cluster On / Off** while parked.
 4. Pick your theme. It stays selected across drive modes.
 5. Verify speed/RPM readability, factory warnings, and that Off restores the stock display.
