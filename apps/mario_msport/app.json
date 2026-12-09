@@ -2,7 +2,7 @@
   "id": "mario_msport",
   "title": "Mario Cluster",
   "description": "Mario cluster themes, badge settings, and live speed, RPM, oil and coolant gauges.",
-  "version": "0.4.45",
+  "version": "0.4.46",
   "vendor": "custom",
   "loggingId": "OAMR",
   "iconGlyph": "CLU",
@@ -21,7 +21,6 @@
     "calibration.js",
     "visible.js",
     "page.js",
-    "waze.js",
     "previews.js",
     "sensors.js",
     "screen.js",
@@ -178,12 +177,6 @@
           "Bowser"
         ]
       ]
-    },
-    {
-      "key": "mapInTheme",
-      "label": "Show Waze map inside the theme",
-      "type": "bool",
-      "default": false
     }
   ],
   "config": {
@@ -225,11 +218,6 @@
       "demo": "off"
     },
     "liveOnly": true,
-    "waze": {
-      "comment": "Show Waze map inside the theme (shared/waze.js): waze-on-cluster's status file (read every second) and its control socket (one short 'start' command, then closed). Paths from waze-on-cluster 0.9.3.",
-      "status": "/run/waze-on-cluster/status.json",
-      "control": "/dev/shm/waze-on-cluster/ctl.sock"
-    },
     "gaugePollMs": 100
   },
   "keepRunning": true
