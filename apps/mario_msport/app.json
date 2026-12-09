@@ -2,7 +2,7 @@
   "id": "mario_msport",
   "title": "Mario Cluster",
   "description": "Mario cluster themes, badge settings, and live speed, RPM, oil and coolant gauges.",
-  "version": "0.4.47",
+  "version": "0.4.48",
   "vendor": "custom",
   "loggingId": "OAMR",
   "iconGlyph": "CLU",
