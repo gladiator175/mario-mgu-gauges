@@ -1,5 +1,9 @@
 # Mario Cluster — BMW 540i xDrive
 
+Version **0.4.47** replaces **Lakitu & Birdo** with **Birdo — Dark Sky** in the same theme slot. Birdo sits in the left artwork area, pink clouds span the lower background, and a short four-point drop and a longer pink shooting star alternate in the upper-right sky every 30 seconds. The Bowser theme’s live gauge layout and top badge positions carry over.
+
+Version **0.4.46** removes the Waze map tab and integration.
+
 Version **0.4.45** keeps MPH visible in accessory mode and polls vehicle speed once per second there. Play demo is available while stopped with the engine off. Boo retains six routes with less per-frame pixel work. The app hides duplicate theme labels and trims the Waze panel.
 
 Version **0.4.44** updates the digital speed display in 1 mph steps and uses the HUD speed signal when available.
